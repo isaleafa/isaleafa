@@ -50,7 +50,7 @@
   <rect x="20" y="18" width="10" height="10" fill="#0e0e0e" />
   <text x="38" y="28" fill="#0e0e0e" class="mono bar-txt">ISALEAFA.LOC.CC</text>
   <rect x="178" y="16" width="7" height="14" fill="#0e0e0e" class="blink" />
-  <text x="826" y="28" text-anchor="end" fill="#0e0e0e" class="mono bar-txt">SHANGHAI · 3°C · MOSTLY CLEAR</text>
+  <text x="826" y="28" text-anchor="end" fill="#0e0e0e" class="mono bar-txt">SHANGHAI · 5°C · CLEAR NIGHT</text>
 
   <!-- Left: LEAF.SYS 1-bit pixel portrait card -->
   <rect x="44" y="70" width="212" height="226" fill="#f0f0f0" />
@@ -357,48 +357,34 @@
 
   <!-- Live pixel sky & animated walking sprout stage -->
   <g clip-path="url(#stage-clip-dark)" shape-rendering="crispEdges">
-    <g class="cloud-slow"><rect x="694" y="62" width="18" height="3" fill="#f0f0f0"/>
-    <rect x="688" y="65" width="6" height="3" fill="#f0f0f0"/>
-    <rect x="694" y="65" width="18" height="3" fill="#0e0e0e"/>
-    <rect x="712" y="65" width="6" height="3" fill="#f0f0f0"/>
-    <rect x="685" y="68" width="3" height="3" fill="#f0f0f0"/>
-    <rect x="688" y="68" width="30" height="3" fill="#0e0e0e"/>
-    <rect x="718" y="68" width="3" height="3" fill="#f0f0f0"/>
-    <rect x="679" y="71" width="6" height="3" fill="#f0f0f0"/>
-    <rect x="685" y="71" width="36" height="3" fill="#0e0e0e"/>
-    <rect x="721" y="71" width="6" height="3" fill="#f0f0f0"/>
-    <rect x="676" y="74" width="3" height="3" fill="#f0f0f0"/>
-    <rect x="679" y="74" width="48" height="3" fill="#0e0e0e"/>
-    <rect x="727" y="74" width="3" height="3" fill="#f0f0f0"/>
-    <rect x="676" y="77" width="3" height="3" fill="#f0f0f0"/>
-    <rect x="679" y="77" width="48" height="3" fill="#0e0e0e"/>
-    <rect x="727" y="77" width="3" height="3" fill="#f0f0f0"/>
-    <rect x="679" y="80" width="48" height="3" fill="#f0f0f0"/></g>
-    <g class="cloud-fast"><rect x="748" y="92" width="8" height="2" fill="#f0f0f0"/>
-    <rect x="744" y="94" width="4" height="2" fill="#f0f0f0"/>
-    <rect x="748" y="94" width="8" height="2" fill="#0e0e0e"/>
-    <rect x="756" y="94" width="4" height="2" fill="#f0f0f0"/>
-    <rect x="742" y="96" width="2" height="2" fill="#f0f0f0"/>
-    <rect x="744" y="96" width="16" height="2" fill="#0e0e0e"/>
-    <rect x="760" y="96" width="2" height="2" fill="#f0f0f0"/>
-    <rect x="744" y="98" width="16" height="2" fill="#f0f0f0"/></g>
-    <g class="star"><rect x="786" y="54" width="3" height="3" fill="#f0f0f0"/>
-    <rect x="777" y="57" width="3" height="3" fill="#f0f0f0"/>
-    <rect x="795" y="57" width="3" height="3" fill="#f0f0f0"/>
-    <rect x="783" y="60" width="9" height="3" fill="#f0f0f0"/>
-    <rect x="780" y="63" width="3" height="3" fill="#f0f0f0"/>
-    <rect x="783" y="63" width="9" height="3" fill="#0e0e0e"/>
-    <rect x="792" y="63" width="3" height="3" fill="#f0f0f0"/>
-    <rect x="774" y="66" width="3" height="3" fill="#f0f0f0"/>
-    <rect x="780" y="66" width="15" height="3" fill="#0e0e0e"/>
-    <rect x="798" y="66" width="3" height="3" fill="#f0f0f0"/>
-    <rect x="780" y="69" width="3" height="3" fill="#f0f0f0"/>
-    <rect x="783" y="69" width="9" height="3" fill="#0e0e0e"/>
-    <rect x="792" y="69" width="3" height="3" fill="#f0f0f0"/>
-    <rect x="783" y="72" width="9" height="3" fill="#f0f0f0"/>
-    <rect x="777" y="75" width="3" height="3" fill="#f0f0f0"/>
-    <rect x="795" y="75" width="3" height="3" fill="#f0f0f0"/>
-    <rect x="786" y="78" width="3" height="3" fill="#f0f0f0"/></g>
+    <g class="star" style="animation-delay: 0.0s"><rect x="657" y="62" width="2" height="2" fill="#f0f0f0"/>
+    <rect x="655" y="64" width="6" height="2" fill="#f0f0f0"/>
+    <rect x="657" y="66" width="2" height="2" fill="#f0f0f0"/></g>
+    <g class="star" style="animation-delay: 0.8s"><rect x="707" y="84" width="2" height="2" fill="#f0f0f0"/>
+    <rect x="705" y="86" width="6" height="2" fill="#f0f0f0"/>
+    <rect x="707" y="88" width="2" height="2" fill="#f0f0f0"/></g>
+    <g class="star" style="animation-delay: 0.4s"><rect x="742" y="58" width="2" height="2" fill="#f0f0f0"/>
+    <rect x="740" y="60" width="6" height="2" fill="#f0f0f0"/>
+    <rect x="742" y="62" width="2" height="2" fill="#f0f0f0"/></g>
+    <g class="star" style="animation-delay: 1.2s"><rect x="362" y="206" width="2" height="2" fill="#f0f0f0"/>
+    <rect x="360" y="208" width="6" height="2" fill="#f0f0f0"/>
+    <rect x="362" y="210" width="2" height="2" fill="#f0f0f0"/></g>
+    <g class="star" style="animation-delay: 0.6s"><rect x="512" y="200" width="2" height="2" fill="#f0f0f0"/>
+    <rect x="510" y="202" width="6" height="2" fill="#f0f0f0"/>
+    <rect x="512" y="204" width="2" height="2" fill="#f0f0f0"/></g>
+    <g class="star" style="animation-delay: 1.0s"><rect x="677" y="208" width="2" height="2" fill="#f0f0f0"/>
+    <rect x="675" y="210" width="6" height="2" fill="#f0f0f0"/>
+    <rect x="677" y="212" width="2" height="2" fill="#f0f0f0"/></g>
+    <g><rect x="781" y="56" width="12" height="3" fill="#f0f0f0"/>
+    <rect x="778" y="59" width="6" height="3" fill="#f0f0f0"/>
+    <rect x="775" y="62" width="6" height="3" fill="#f0f0f0"/>
+    <rect x="772" y="65" width="6" height="3" fill="#f0f0f0"/>
+    <rect x="772" y="68" width="6" height="3" fill="#f0f0f0"/>
+    <rect x="775" y="71" width="6" height="3" fill="#f0f0f0"/>
+    <rect x="793" y="71" width="3" height="3" fill="#f0f0f0"/>
+    <rect x="778" y="74" width="6" height="3" fill="#f0f0f0"/>
+    <rect x="790" y="74" width="6" height="3" fill="#f0f0f0"/>
+    <rect x="781" y="77" width="12" height="3" fill="#f0f0f0"/></g>
     <!-- Timeline baseline + year ticks -->
     <line x1="292" y1="283" x2="814" y2="283" stroke="#f0f0f0" stroke-width="2.5" />
     <line x1="320" y1="277" x2="320" y2="283" stroke="#f0f0f0" stroke-width="2" />
