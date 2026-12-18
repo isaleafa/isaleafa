@@ -15,7 +15,7 @@
   <!-- Header bar -->
   <rect x="6" y="6" width="836" height="32" fill="#111111" />
   <text x="26" y="27" fill="#ffffff" class="mono bar-txt">NOW</text>
-  <text x="826" y="27" text-anchor="end" fill="#ffffff" class="mono bar-txt">UPDATED 2026-12-18 12:48 CST</text>
+  <text x="826" y="27" text-anchor="end" fill="#ffffff" class="mono bar-txt">UPDATED 2026-12-18 20:20 CST</text>
 
   <!-- Left: Now facts -->
     <text x="26" y="74" fill="#666666" class="mono key">BUILDING</text>
