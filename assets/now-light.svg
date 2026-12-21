@@ -15,7 +15,7 @@
   <!-- Header bar -->
   <rect x="6" y="6" width="836" height="32" fill="#111111" />
   <text x="26" y="27" fill="#ffffff" class="mono bar-txt">NOW</text>
-  <text x="826" y="27" text-anchor="end" fill="#ffffff" class="mono bar-txt">UPDATED 2026-12-21 22:43 CST</text>
+  <text x="826" y="27" text-anchor="end" fill="#ffffff" class="mono bar-txt">UPDATED 2026-12-22 06:27 CST</text>
 
   <!-- Left: Now facts -->
     <text x="26" y="74" fill="#666666" class="mono key">BUILDING</text>
@@ -25,7 +25,7 @@
   <text x="128" y="112" fill="#111111" class="mono val">MCP / Agent 编排、personal-ai-inbox 与复古像素小实验</text>
   <line x1="26" y1="128" x2="624" y2="128" stroke="#666666" stroke-width="1" stroke-dasharray="3 3" />
   <text x="26" y="150" fill="#666666" class="mono key">STACK</text>
-  <text x="128" y="150" fill="#111111" class="mono val">Swift · Python · JavaScript · TypeScript · Shell</text>
+  <text x="128" y="150" fill="#111111" class="mono val">Python · Swift · JavaScript · TypeScript · Shell</text>
   <line x1="26" y1="166" x2="624" y2="166" stroke="#666666" stroke-width="1" stroke-dasharray="3 3" />
   <text x="26" y="188" fill="#666666" class="mono key">WEATHER</text>
   <text x="128" y="188" fill="#111111" class="mono val">Shanghai · 0°C, clear night (auto-updated)</text>
