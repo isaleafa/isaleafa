@@ -50,7 +50,7 @@
   <rect x="20" y="18" width="10" height="10" fill="#ffffff" />
   <text x="38" y="28" fill="#ffffff" class="mono bar-txt">ISALEAFA.LOC.CC</text>
   <rect x="178" y="16" width="7" height="14" fill="#ffffff" class="blink" />
-  <text x="826" y="28" text-anchor="end" fill="#ffffff" class="mono bar-txt">SHANGHAI · 6°C · MOSTLY CLEAR</text>
+  <text x="826" y="28" text-anchor="end" fill="#ffffff" class="mono bar-txt">SHANGHAI · 5°C · CLOUDY</text>
 
   <!-- Left: LEAF.SYS 1-bit pixel portrait card -->
   <rect x="44" y="70" width="212" height="226" fill="#111111" />
@@ -382,23 +382,6 @@
     <rect x="744" y="96" width="16" height="2" fill="#ffffff"/>
     <rect x="760" y="96" width="2" height="2" fill="#111111"/>
     <rect x="744" y="98" width="16" height="2" fill="#111111"/></g>
-    <g class="star"><rect x="786" y="54" width="3" height="3" fill="#111111"/>
-    <rect x="777" y="57" width="3" height="3" fill="#111111"/>
-    <rect x="795" y="57" width="3" height="3" fill="#111111"/>
-    <rect x="783" y="60" width="9" height="3" fill="#111111"/>
-    <rect x="780" y="63" width="3" height="3" fill="#111111"/>
-    <rect x="783" y="63" width="9" height="3" fill="#ffffff"/>
-    <rect x="792" y="63" width="3" height="3" fill="#111111"/>
-    <rect x="774" y="66" width="3" height="3" fill="#111111"/>
-    <rect x="780" y="66" width="15" height="3" fill="#ffffff"/>
-    <rect x="798" y="66" width="3" height="3" fill="#111111"/>
-    <rect x="780" y="69" width="3" height="3" fill="#111111"/>
-    <rect x="783" y="69" width="9" height="3" fill="#ffffff"/>
-    <rect x="792" y="69" width="3" height="3" fill="#111111"/>
-    <rect x="783" y="72" width="9" height="3" fill="#111111"/>
-    <rect x="777" y="75" width="3" height="3" fill="#111111"/>
-    <rect x="795" y="75" width="3" height="3" fill="#111111"/>
-    <rect x="786" y="78" width="3" height="3" fill="#111111"/></g>
     <!-- Timeline baseline + year ticks -->
     <line x1="292" y1="283" x2="814" y2="283" stroke="#111111" stroke-width="2.5" />
     <line x1="320" y1="277" x2="320" y2="283" stroke="#111111" stroke-width="2" />
